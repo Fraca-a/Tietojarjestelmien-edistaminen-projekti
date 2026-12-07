@@ -1,0 +1,95 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  background: #f4f5f7;
+  color: #1d2433;
+}
+
+header {
+  background: #1f3864;
+  color: #fff;
+  padding: 1.25rem 1.5rem;
+}
+header h1 { margin: 0; font-size: 1.6rem; }
+.alaotsikko { margin: .25rem 0 0; opacity: .8; }
+
+.suodattimet {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: flex-end;
+  padding: 1rem 1.5rem;
+  background: #fff;
+  border-bottom: 1px solid #dde1e8;
+}
+.suodattimet label {
+  display: flex;
+  flex-direction: column;
+  gap: .3rem;
+  font-size: .85rem;
+  font-weight: 600;
+}
+.suodattimet input[type="search"],
+.suodattimet select {
+  font: inherit;
+  font-weight: 400;
+  padding: .45rem .6rem;
+  border: 1px solid #b8c0cc;
+  border-radius: 6px;
+  min-width: 13rem;
+}
+.suodattimet .valinta {
+  flex-direction: row;
+  align-items: center;
+  padding-bottom: .5rem;
+}
+
+.maara { margin: 1rem 1.5rem .5rem; color: #4a5568; }
+
+.kortit {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1rem;
+  padding: 0 1.5rem 2rem;
+}
+
+.kortti {
+  background: #fff;
+  border: 1px solid #dde1e8;
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.kuva {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: top;
+  background: #e2e6ec;
+}
+.tiedot { padding: .75rem .9rem 1rem; }
+.tiedot h2 { font-size: 1.05rem; margin: 0 0 .4rem; }
+.tiedot p { margin: .2rem 0; font-size: .9rem; }
+.puolue { display: flex; align-items: center; gap: .4rem; }
+.logo { width: 22px; height: 22px; object-fit: contain; }
+.piiri { color: #5a6475; }
+.ministeri {
+  display: inline-block;
+  margin-top: .5rem;
+  padding: .15rem .5rem;
+  background: #fff4d6;
+  border: 1px solid #e6c35c;
+  border-radius: 999px;
+  font-size: .75rem;
+  font-weight: 600;
+}
+
+@media (max-width: 500px) {
+  .suodattimet { padding: 1rem; }
+  .suodattimet label { width: 100%; }
+  .suodattimet input[type="search"], .suodattimet select { min-width: 0; width: 100%; }
+  .kortit { padding: 0 1rem 2rem; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+}

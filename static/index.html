@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kansanedustajat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Kansanedustajat</h1>
+    <p class="alaotsikko">Eduskunta 2019–2023</p>
+  </header>
+
+  <section class="suodattimet" aria-label="Haku ja suodattimet">
+    <label>
+      Nimi
+      <input type="search" id="haku" placeholder="Hae nimellä…" autocomplete="off">
+    </label>
+    <label>
+      Puolue
+      <select id="puolue">
+        <option value="">Kaikki puolueet</option>
+      </select>
+    </label>
+    <label>
+      Vaalipiiri
+      <select id="vaalipiiri">
+        <option value="">Kaikki vaalipiirit</option>
+      </select>
+    </label>
+    <label class="valinta">
+      <input type="checkbox" id="ministerit">
+      Vain ministerit
+    </label>
+  </section>
+
+  <p id="maara" class="maara" aria-live="polite"></p>
+  <main id="kortit" class="kortit"></main>
+
+  <script src="app.js"></script>
+</body>
+</html>
